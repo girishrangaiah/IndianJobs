@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+/* Markdown Styles */
+.markdown-body {
+  @apply text-gray-800 leading-relaxed;
+}
+
+.markdown-body h1 {
+  @apply text-3xl font-bold mb-6 mt-8 border-b pb-2 text-gray-900;
+}
+
+.markdown-body h2 {
+  @apply text-2xl font-bold mb-4 mt-6 text-gray-900;
+}
+
+.markdown-body h3 {
+  @apply text-xl font-bold mb-3 mt-5 text-gray-800;
+}
+
+.markdown-body p {
+  @apply mb-4;
+}
+
+.markdown-body strong {
+  @apply font-bold text-indigo-700 block mt-6 mb-2 text-lg;
+}
+
+.markdown-body ul, .markdown-body ol {
+  @apply pl-6 mb-4 list-disc;
+}
+
+.markdown-body li {
+  @apply mb-2;
+}
+
+.markdown-body blockquote {
+  @apply border-l-4 border-indigo-200 pl-4 italic text-gray-600 my-4;
+}
+
+.markdown-body hr {
+  @apply my-8 border-gray-200;
+}
